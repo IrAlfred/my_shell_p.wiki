@@ -172,9 +172,3 @@ L’outil invite à renseigner diverses informations sur la cible (nom, prénom,
 | add special chars at the end | y          |
 | some random numbers at the end | y        |
 | Leet mode?           | n                  |
-
-myfile: jean.txt in home
-
-
-
-
